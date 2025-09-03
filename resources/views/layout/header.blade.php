@@ -5319,11 +5319,7 @@
     <script type="text/javascript" src="wp-includes/js/jquery/jquery.minf43b.js?ver=3.7.1" id="jquery-core-js"></script>
     <script type="text/javascript" src="wp-includes/js/jquery/jquery-migrate.min5589.js?ver=3.4.1"
         id="jquery-migrate-js"></script>
-    <script type="text/javascript" id="ays-pb-js-extra">
-        /* <![CDATA[ */
-        var pbLocalizeObj = { "ajax": "https:\/\/modernlawcollege.org\/wp-admin\/admin-ajax.php", "seconds": "seconds", "thisWillClose": "This will close in", "icons": { "close_icon": "<svg class=\"ays_pb_material_close_icon\" xmlns=\"https:\/\/www.w3.org\/2000\/svg\" height=\"36px\" viewBox=\"0 0 24 24\" width=\"36px\" fill=\"#000000\" alt=\"Pop-up Close\"><path d=\"M0 0h24v24H0z\" fill=\"none\"\/><path d=\"M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z\"\/><\/svg>", "close_circle_icon": "<svg class=\"ays_pb_material_close_circle_icon\" xmlns=\"https:\/\/www.w3.org\/2000\/svg\" height=\"24\" viewBox=\"0 0 24 24\" width=\"36\" alt=\"Pop-up Close\"><path d=\"M0 0h24v24H0z\" fill=\"none\"\/><path d=\"M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z\"\/><\/svg>", "volume_up_icon": "<svg class=\"ays_pb_fa_volume\" xmlns=\"https:\/\/www.w3.org\/2000\/svg\" height=\"24\" viewBox=\"0 0 24 24\" width=\"36\"><path d=\"M0 0h24v24H0z\" fill=\"none\"\/><path d=\"M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z\"\/><\/svg>", "volume_mute_icon": "<svg xmlns=\"https:\/\/www.w3.org\/2000\/svg\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\"><path d=\"M0 0h24v24H0z\" fill=\"none\"\/><path d=\"M7 9v6h4l5 5V4l-5 5H7z\"\/><\/svg>" } };
-        /* ]]> */
-    </script>
+    
     <script type="text/javascript" src="wp-content/plugins/ays-popup-box/public/js/ays-pb-publicdeba.js?ver=5.5.0"
         id="ays-pb-js"></script>
     <link rel="https://api.w.org/" href="wp-json/index.html" />
@@ -5332,10 +5328,8 @@
     <meta name="generator" content="WordPress 6.8.1" />
     <link rel="canonical" href="index.html" />
     <link rel='shortlink' href='index.html' />
-    <link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed"
-        href="wp-json/oembed/1.0/embed34b6.json?url=https%3A%2F%2Fmodernlawcollege.org%2F" />
-    <link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed"
-        href="wp-json/oembed/1.0/embedf782?url=https%3A%2F%2Fmodernlawcollege.org%2F&amp;format=xml" />
+    
+    
     <script type="text/javascript">
         function tc_insert_internal_css(css) {
             var tc_style = document.createElement("style");
@@ -5376,7 +5370,7 @@
     <link rel="icon" href="wp-content/uploads/2021/09/cropped-logo-300x200-1-192x192.jpg" sizes="192x192" />
     <link rel="apple-touch-icon" href="wp-content/uploads/2021/09/cropped-logo-300x200-1-180x180.jpg" />
     <meta name="msapplication-TileImage"
-        content="https://modernlawcollege.org/wp-content/uploads/2021/09/cropped-logo-300x200-1-270x270.jpg" />
+        content="favicon.png" />
     <script>function setREVStartSize(e) {
             //window.requestAnimationFrame(function() {
             window.RSIW = window.RSIW === undefined ? window.innerWidth : window.RSIW;
@@ -5567,13 +5561,7 @@
             unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
         }
     </style>
-    <script type="text/javascript">
-        if (typeof ajaxurl === 'undefined') {
-            /* <![CDATA[ */
-            var ajaxurl = "https://modernlawcollege.org/wp-admin/admin-ajax.php"
-            /* ]]> */
-        }
-    </script>
+    
 </head>
 
 <body
@@ -6361,10 +6349,7 @@
 
                         /* End custom CSS */
                     </style>
-                    <li id="menu-item-15510"
-                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-9997 current_page_item menu-item-15510 nav-item active">
-                        <a href="index.html" aria-current="page" class="thim-ekits-menu__nav-link active"><span
-                                class="thim-ekits-menu__has-icon"><i class="fas fa-home" style=""></i></span>.</a></li>
+                    
                     <li id="menu-item-15352"
                         class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15352 nav-item thim-ekits-menu__has-dropdown thim-ekits-menu__mega-menu">
                         <a href="about-us/index.html" class="thim-ekits-menu__nav-link">About</a><span
@@ -6401,25 +6386,7 @@
                                                         </button>
                                                         <ul id="menu-about"
                                                             class="thim-ekits-menu__nav navbar-main-menu">
-                                                            <li id="menu-item-15541"
-                                                                class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-15541 nav-item thim-ekits-menu__has-dropdown">
-                                                                <a href="progressiveness-education-society/index.html"
-                                                                    class="thim-ekits-menu__nav-link">Progressive
-                                                                    Education Society</a><span
-                                                                    class="thim-ekits-menu__icon"></span>
-                                                                <ul class="thim-ekits-menu__dropdown sub-menu">
-                                                                    <li id="menu-item-15542"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15542 nav-item">
-                                                                        <a href="management-committee/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Management
-                                                                            Committee</a>
-                                                                    <li id="menu-item-15543"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15543 nav-item">
-                                                                        <a href="p-e-society-institutions/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">P.E.Society
-                                                                            Institutions</a>
-                                                                </ul>
-                                                            </li>
+                                                            
                                                             <li id="menu-item-15544"
                                                                 class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-15544 nav-item thim-ekits-menu__has-dropdown">
                                                                 <a href="about-us/index.html"
@@ -6432,68 +6399,28 @@
                                                                         <a href="vision-mission-quality-policy/index.html"
                                                                             class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Vision
                                                                             Mission &#038; Quality Policy</a>
-                                                                    <li id="menu-item-15546"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15546 nav-item">
-                                                                        <a href="about-us/organogram/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Organogram</a>
-                                                                    <li id="menu-item-15547"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15547 nav-item">
-                                                                        <a href="college-development-committee/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">College
-                                                                            Development Committee</a>
-                                                                    <li id="menu-item-17340"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17340 nav-item">
-                                                                        <a href="sports-gymnasium/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Sports
-                                                                            &#038; Gymnasium</a>
-                                                                    <li id="menu-item-17428"
-                                                                        class="menu-item menu-item-type-custom menu-item-object-custom menu-item-17428 nav-item">
-                                                                        <a target="_blank" rel="noopener"
-                                                                            href="wp-content/uploads/2023/12/Academic-Physical-Facilities-New.pdf"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Academic
-                                                                            Facilities</a>
+                                                                    
                                                                 </ul>
                                                             </li>
                                                             <li id="menu-item-17302"
                                                                 class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17302 nav-item thim-ekits-menu__has-dropdown">
-                                                                <a href="#" class="thim-ekits-menu__nav-link">Team
-                                                                    MLC</a><span class="thim-ekits-menu__icon"></span>
+                                                                <a href="#" class="thim-ekits-menu__nav-link">Management</a><span class="thim-ekits-menu__icon"></span>
                                                                 <ul class="thim-ekits-menu__dropdown sub-menu">
                                                                     <li id="menu-item-15551"
                                                                         class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15551 nav-item">
                                                                         <a href="chairmans-message/index.html"
                                                                             class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Chairman’s
                                                                             Message</a>
-                                                                    <li id="menu-item-15553"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15553 nav-item">
-                                                                        <a href="from-the-coordinators-desk/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">From
-                                                                            the Coordinator’s Desk</a>
+                                                                   
                                                                     <li id="menu-item-15552"
                                                                         class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15552 nav-item">
                                                                         <a href="principals-message/index.html"
                                                                             class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Principal’s
                                                                             Message</a>
-                                                                    <li id="menu-item-15554"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15554 nav-item">
-                                                                        <a href="issn-editorial-board/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">ISSN
-                                                                            Editorial Board</a>
-                                                                    <li id="menu-item-16285"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16285 nav-item">
-                                                                        <a href="teaching-faculty/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Teaching
-                                                                            Faculty</a>
-                                                                    <li id="menu-item-15550"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15550 nav-item">
-                                                                        <a href="visiting-faculty/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Visiting
-                                                                            Faculty</a>
-                                                                    <li id="menu-item-15555"
-                                                                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15555 nav-item">
-                                                                        <a href="non-teaching-staff/index.html"
-                                                                            class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Non
-                                                                            Teaching Staff</a>
+                                                                    
+                                                                   
+                                                                    
+                                                                    
                                                                 </ul>
                                                             </li>
                                                             <li id="menu-item-15565"
@@ -6797,13 +6724,7 @@
                                                                         Book Reading Club
                                                                     </a>
                                                                 </li>
-                                                                <li>
-                                                                    <a href="modern-arbitration-centre/index.html"
-                                                                        target="_blank">
-
-                                                                        Modern Arbitration Centre
-                                                                    </a>
-                                                                </li>
+                                                              
                                                                 <li>
                                                                     <a href="competitive-examination-cell/index.html"
                                                                         target="_blank">
@@ -7801,35 +7722,14 @@
                                                                                         Sports
                                                                                     </a>
                                                                                 </li>
-                                                                                <li>
-                                                                                    <a
-                                                                                        href="modern-arbitration-centre/index.html">
-
-                                                                                        Modern Arbitration Centre
-                                                                                    </a>
-                                                                                </li>
+                                                                              
                                                                             </ul>
                                                                         </div>
                                                                     </div>
                                                                 </div>
                                                             </div>
                                                         </div>
-                                                        <div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-b4ab9b5"
-                                                            data-id="b4ab9b5" data-element_type="column">
-                                                            <div
-                                                                class="elementor-widget-wrap elementor-element-populated">
-                                                                <div class="elementor-element elementor-element-8682c88 elementor-widget__width-auto elementor-widget elementor-widget-thim-login-popup"
-                                                                    data-id="8682c88" data-element_type="widget"
-                                                                    data-widget_type="thim-login-popup.default">
-                                                                    <div class="elementor-widget-container">
-                                                                        <div class="thim-link-login thim-login-popup">
-                                                                            <a class="login js-show-popup"
-                                                                                href="account/index.html">Login</a>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                        </div>
+                                                       
                                                     </div>
                                                 </section>
                                             </div>
@@ -7846,19 +7746,14 @@
                         <div class="navigation col-sm-12">
                             <div class="tm-table">
                                 <div class="width-logo table-cell sm-logo">
-                                    <a href="index.html" title="Modern Law College - " rel="home" class="thim-logo"><img
-                                            src="wp-content/uploads/2023/10/black-e1697104922549.png"
-                                            alt="Modern Law College" width="auto" height="auto"></a>
+                                    <a href="index.html" title="LTDK Law College - " rel="home" class="thim-logo"><img
+                                            src="web 1.jpg"
+                                            alt="LTDK Law College" width="auto" height="auto"></a>
                                 </div>
 
                                 <nav class="width-navigation table-cell table-right">
                                     <ul class="nav navbar-nav menu-main-menu thim-ekits-menu__nav">
-                                        <li
-                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-9997 current_page_item menu-item-15510 nav-item active">
-                                            <a href="index.html" aria-current="page"
-                                                class="thim-ekits-menu__nav-link active"><span
-                                                    class="thim-ekits-menu__has-icon"><i class="fas fa-home"
-                                                        style=""></i></span>.</a></li>
+                                        
                                         <li
                                             class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15352 nav-item thim-ekits-menu__has-dropdown thim-ekits-menu__mega-menu">
                                             <a href="about-us/index.html"
@@ -7906,26 +7801,7 @@
                                                                             </button>
                                                                             <ul id="menu-about-1"
                                                                                 class="thim-ekits-menu__nav navbar-main-menu">
-                                                                                <li
-                                                                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-15541 nav-item thim-ekits-menu__has-dropdown">
-                                                                                    <a href="progressiveness-education-society/index.html"
-                                                                                        class="thim-ekits-menu__nav-link">Progressive
-                                                                                        Education Society</a><span
-                                                                                        class="thim-ekits-menu__icon"></span>
-                                                                                    <ul
-                                                                                        class="thim-ekits-menu__dropdown sub-menu">
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15542 nav-item">
-                                                                                            <a href="management-committee/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Management
-                                                                                                Committee</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15543 nav-item">
-                                                                                            <a href="p-e-society-institutions/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">P.E.Society
-                                                                                                Institutions</a>
-                                                                                    </ul>
-                                                                                </li>
+                                                                                
                                                                                 <li
                                                                                     class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-15544 nav-item thim-ekits-menu__has-dropdown">
                                                                                     <a href="about-us/index.html"
@@ -7940,35 +7816,14 @@
                                                                                                 class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Vision
                                                                                                 Mission &#038; Quality
                                                                                                 Policy</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15546 nav-item">
-                                                                                            <a href="about-us/organogram/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Organogram</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15547 nav-item">
-                                                                                            <a href="college-development-committee/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">College
-                                                                                                Development
-                                                                                                Committee</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17340 nav-item">
-                                                                                            <a href="sports-gymnasium/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Sports
-                                                                                                &#038; Gymnasium</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-17428 nav-item">
-                                                                                            <a target="_blank"
-                                                                                                rel="noopener"
-                                                                                                href="wp-content/uploads/2023/12/Academic-Physical-Facilities-New.pdf"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Academic
-                                                                                                Facilities</a>
+                                                                                       
                                                                                     </ul>
                                                                                 </li>
                                                                                 <li
                                                                                     class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17302 nav-item thim-ekits-menu__has-dropdown">
                                                                                     <a href="#"
-                                                                                        class="thim-ekits-menu__nav-link">Team
-                                                                                        MLC</a><span
+                                                                                        class="thim-ekits-menu__nav-link">Management
+                                                                                        </a><span
                                                                                         class="thim-ekits-menu__icon"></span>
                                                                                     <ul
                                                                                         class="thim-ekits-menu__dropdown sub-menu">
@@ -7977,37 +7832,14 @@
                                                                                             <a href="chairmans-message/index.html"
                                                                                                 class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Chairman’s
                                                                                                 Message</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15553 nav-item">
-                                                                                            <a href="from-the-coordinators-desk/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">From
-                                                                                                the Coordinator’s
-                                                                                                Desk</a>
+                                                                                        
                                                                                         <li
                                                                                             class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15552 nav-item">
                                                                                             <a href="principals-message/index.html"
                                                                                                 class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Principal’s
                                                                                                 Message</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15554 nav-item">
-                                                                                            <a href="issn-editorial-board/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">ISSN
-                                                                                                Editorial Board</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16285 nav-item">
-                                                                                            <a href="teaching-faculty/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Teaching
-                                                                                                Faculty</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15550 nav-item">
-                                                                                            <a href="visiting-faculty/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Visiting
-                                                                                                Faculty</a>
-                                                                                        <li
-                                                                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15555 nav-item">
-                                                                                            <a href="non-teaching-staff/index.html"
-                                                                                                class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Non
-                                                                                                Teaching Staff</a>
+                                                                                        
+                                                                                        
                                                                                     </ul>
                                                                                 </li>
                                                                                 <li
@@ -8030,7 +7862,7 @@
                                                 </div>
                                             </ul>
                                         </li>
-                                        <li
+                                        <!-- <li
                                             class="menu-item menu-item-type-custom menu-item-object-custom menu-item-18306 nav-item thim-ekits-menu__has-dropdown thim-ekits-menu__mega-menu">
                                             <a href="#" class="thim-ekits-menu__nav-link">MLC Cell</a><span
                                                 class="thim-ekits-menu__icon"></span>
@@ -8333,13 +8165,7 @@
                                                                                             Book Reading Club
                                                                                         </a>
                                                                                     </li>
-                                                                                    <li>
-                                                                                        <a href="modern-arbitration-centre/index.html"
-                                                                                            target="_blank">
-
-                                                                                            Modern Arbitration Centre
-                                                                                        </a>
-                                                                                    </li>
+                                                                                   
                                                                                     <li>
                                                                                         <a href="competitive-examination-cell/index.html"
                                                                                             target="_blank">
@@ -8357,7 +8183,7 @@
                                                     </section>
                                                 </div>
                                             </ul>
-                                        </li>
+                                        </li> -->
                                         <li
                                             class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15410 nav-item thim-ekits-menu__has-dropdown thim-ekits-menu__mega-menu">
                                             <a href="iqac/index.html" class="thim-ekits-menu__nav-link">IQAC</a><span
@@ -8389,56 +8215,10 @@
                                                                                             IQAC Members
                                                                                         </a>
                                                                                     </li>
-                                                                                    <li>
-                                                                                        <a href="iqac/significant-contributions-iqac/index.html"
-                                                                                            target="_blank">
-
-                                                                                            Significant Contributions –
-                                                                                            IQAC
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="aqar/ssr/index.html"
-                                                                                            target="_blank">
-
-                                                                                            SSR Additional Info
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="iqac-minutes/index.html"
-                                                                                            target="_blank">
-
-                                                                                            IQAC Minutes
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="https://drive.google.com/drive/folders/19GPq8-K7vsfF7xz7as4AoH9w6smD0x0u?usp=share_linkcollege.org/iqac-minutes/"
-                                                                                            target="_blank">
-
-                                                                                            Budget and Audits
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="nirf/index.html"
-                                                                                            target="_blank">
-
-                                                                                            NIRF
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="aishe/index.html"
-                                                                                            target="_blank">
-
-                                                                                            AISHE
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="ariia-report/index.html"
-                                                                                            target="_blank">
-
-                                                                                            ATAL ARIIA Report
-                                                                                        </a>
-                                                                                    </li>
+                                                                                    
+                                                                                   
+                                                                                    
+                                                                                    
                                                                                 </ul>
                                                                             </div>
                                                                         </div>
@@ -8464,29 +8244,8 @@
                                                                         <div class="elementor-widget-container">
                                                                             <div class="header-info-swapper">
                                                                                 <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="about-the-college-from-parent/index.html">
-
-                                                                                            About the College From
-                                                                                            Parent
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="about-the-college-from-students/index.html">
-
-                                                                                            About The College From
-                                                                                            Students
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="alumni-form/index.html">
-
-                                                                                            Alumni Form
-                                                                                        </a>
-                                                                                    </li>
+                                                                  
+                                                                                    
                                                                                     <li>
                                                                                         <a
                                                                                             href="employer-feedback/index.html">
@@ -8494,21 +8253,8 @@
                                                                                             Employer Feedback
                                                                                         </a>
                                                                                     </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="about-teaching-and-curriculum-from-student/index.html">
-
-                                                                                            About Teaching and
-                                                                                            Curriculum From Student
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="about-teachers-from-student/index.html">
-
-                                                                                            About Teachers From Student
-                                                                                        </a>
-                                                                                    </li>
+                                                                                   
+                                                                                   
                                                                                     <li>
                                                                                         <a
                                                                                             href="about-the-college-and-curriculum-from-teachers/index.html">
@@ -8527,47 +8273,8 @@
                                                                 data-id="25c8db3c" data-element_type="column">
                                                                 <div
                                                                     class="elementor-widget-wrap elementor-element-populated">
-                                                                    <div class="elementor-element elementor-element-708b2b24 elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="708b2b24" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">Students Satisfaction
-                                                                                    Survey </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-453ed63a elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="453ed63a" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a href="wp-content/uploads/2024/05/student-satisfaction-survey-2023-24.pdf"
-                                                                                            target="_blank">
-
-                                                                                            Year 2023-2024
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="wp-content/uploads/2024/01/2022_23_Student_Satisfaction_Survey_Academic_Year_2022_23_Responses-1.pdf"
-                                                                                            target="_blank">
-
-                                                                                            Year 2022-2023
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="wp-content/uploads/2023/12/5_6053354381888195603-1.pdf"
-                                                                                            target="_blank">
-
-                                                                                            Year 2021-2022
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
+                                                                    
+                                                                   
                                                                     <div class="elementor-element elementor-element-bf17884 elementor-widget thim-ekits-heading elementor-widget-thim-heading"
                                                                         data-id="bf17884" data-element_type="widget"
                                                                         data-widget_type="thim-heading.default">
@@ -8588,7 +8295,7 @@
                                                                                         <a
                                                                                             href="year-2022-2023cid/index.html">
 
-                                                                                            Year 2022-2023
+                                                                                            Year 2025-2026
                                                                                         </a>
                                                                                     </li>
                                                                                 </ul>
@@ -8601,46 +8308,8 @@
                                                                 data-id="7f80f2e" data-element_type="column">
                                                                 <div
                                                                     class="elementor-widget-wrap elementor-element-populated">
-                                                                    <div class="elementor-element elementor-element-96b2d30 elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="96b2d30" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">Annual Report </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-bb77283 elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="bb77283" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a href="year-2021-2022/index.html"
-                                                                                            target="_blank">
-
-                                                                                            Year 2021-2022
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="wp-content/uploads/2024/03/AnnualReport_2022-2023.pdf"
-                                                                                            target="_blank">
-
-                                                                                            Year 2022-2023
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="wp-content/uploads/2024/10/Annual-Report.pdf"
-                                                                                            target="_blank">
-
-                                                                                            Year 2023-2024
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
+                                                                    
+                                                                    
                                                                     <div class="elementor-element elementor-element-dc22e4b elementor-widget thim-ekits-heading elementor-widget-thim-heading"
                                                                         data-id="dc22e4b" data-element_type="widget"
                                                                         data-widget_type="thim-heading.default">
@@ -8660,16 +8329,10 @@
                                                                                         <a
                                                                                             href="best-practices-2022-2023/index.html">
 
-                                                                                            Best Practices 2022-2023
+                                                                                            Best Practices 2025-2026
                                                                                         </a>
                                                                                     </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="best-practices-2021-2022/index.html">
-
-                                                                                            Best Practices 2021-2022
-                                                                                        </a>
-                                                                                    </li>
+                                                                                   
                                                                                 </ul>
                                                                             </div>
                                                                         </div>
@@ -8689,7 +8352,7 @@
                                                 <li
                                                     class="menu-item menu-item-type-custom menu-item-object-custom menu-item-19034 nav-item">
                                                     <a target="_blank" rel="noopener"
-                                                        href="https://drive.google.com/drive/u/0/folders/1byK2CBVf2Rts43UMQpaNtjdz-vmMZ_TT"
+                                                        href=""
                                                         class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">NAAC
                                                         2nd Cycle</a>
                                                 <li
@@ -8702,376 +8365,7 @@
                                             class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16862 nav-item thim-ekits-menu__has-dropdown thim-ekits-menu__mega-menu">
                                             <a href="#" class="thim-ekits-menu__nav-link">Library</a><span
                                                 class="thim-ekits-menu__icon"></span>
-                                            <ul class="thim-ekits-menu__content  thim-ekits-menu__content--right thim-ekits-menu__content--screen"
-                                                style=" left: 0; right: auto;"
-                                                data-container="header .thim-nav-wrapper .tm-table">
-                                                <div data-elementor-type="wp-post" data-elementor-id="16863"
-                                                    class="elementor elementor-16863">
-                                                    <section
-                                                        class="elementor-section elementor-top-section elementor-element elementor-element-7dbf1f3b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
-                                                        data-id="7dbf1f3b" data-element_type="section"
-                                                        data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-                                                        <div class="elementor-container elementor-column-gap-default">
-                                                            <div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-7a2e9efc mega-menu-mg15"
-                                                                data-id="7a2e9efc" data-element_type="column">
-                                                                <div
-                                                                    class="elementor-widget-wrap elementor-element-populated">
-                                                                    <div class="elementor-element elementor-element-281daf9f elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="281daf9f" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">About Library </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-4497010f elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="4497010f" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-at-a-glance/index.html">
-
-                                                                                            Library at a Glance
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-committee/index.html">
-
-                                                                                            Library Committee
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-rules/index.html">
-
-                                                                                            Library Rules
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-157c572c elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="157c572c" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">Library Facilities
-                                                                                </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-5be3fc42 elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="5be3fc42" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-facilities/index.html">
-
-                                                                                            Facilities
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="#">
-
-                                                                                            Facilities for Students
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="#">
-
-                                                                                            Facilities Alumni
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-facilities-for-physically-challenged-students/index.html">
-
-                                                                                            Facilities Specially Abled
-                                                                                            Students
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-720da819 mega-menu-mg15"
-                                                                data-id="720da819" data-element_type="column">
-                                                                <div
-                                                                    class="elementor-widget-wrap elementor-element-populated">
-                                                                    <div class="elementor-element elementor-element-60a580f9 elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="60a580f9" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="ask-librarian/index.html">
-
-                                                                                            Ask Librarian
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="web-opac/index.html">
-
-                                                                                            Web OPAC
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-e-resources/index.html">
-
-                                                                                            Library E-resources
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="e-rare-books/index.html">
-
-                                                                                            E-Rare Books
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="plagiarism/index.html">
-
-                                                                                            Plagiarism
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-2f103108 elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="2f103108" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">Library Activities
-                                                                                </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-155f3b7d elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="155f3b7d" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="library-activities/index.html">
-
-                                                                                            Activities
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-3f849b8d"
-                                                                data-id="3f849b8d" data-element_type="column">
-                                                                <div
-                                                                    class="elementor-widget-wrap elementor-element-populated">
-                                                                    <div class="elementor-element elementor-element-1932c572 elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="1932c572" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">Institutional
-                                                                                    Repository </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-34783e4f elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="34783e4f" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/1NeBIB8arcAZ08u9cqM63u_zGM1sOMbTl?usp=sharing">
-
-                                                                                            Institutional Repository
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/1cpTE3s48I3kTLHl6yhw7c1nkMCtxj3Ly?usp=share_link">
-
-                                                                                            College Magazine
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/19tJ0UzLN2Fqx9lVSfCgW8UX7q_P3HNt7?usp=share_link">
-
-                                                                                            College Publications Books
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/1b4HcAtYOsC37J_5eo7-GTMt1IAxuX7gY?usp=share_link">
-
-                                                                                            E- Content Material
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/1mRfFqD2ulE48urAdPhW9GaKdfHeCqWWB?usp=share_link">
-
-                                                                                            Seminar Publications
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/1-fv6QSidPGXtC8avaCjP22agZ_9QzLlJ?usp=share_link">
-
-                                                                                            Moot Court Reports
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="#">
-
-                                                                                            Other Activity Reports
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-59decb05 mega-menu-mg15"
-                                                                data-id="59decb05" data-element_type="column">
-                                                                <div
-                                                                    class="elementor-widget-wrap elementor-element-populated">
-                                                                    <div class="elementor-element elementor-element-b972f3f elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="b972f3f" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">College Newsletter
-                                                                                </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-752ede60 elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="752ede60" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="8-january-2020/index.html">
-
-                                                                                            January 2020
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="9-may-2020/index.html">
-
-                                                                                            May 2020
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="10-june-2021-to-august-2022/index.html">
-
-                                                                                            June 2021 to August 2022
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="wp-content/uploads/2025/07/Sept-Dec-2022.pdf"
-                                                                                            target="_blank">
-
-                                                                                            Sep-Dec 2022
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="wp-content/uploads/2025/07/JAN-JUNE-2023.pdf">
-
-                                                                                            Jan-June-2023
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="wp-content/uploads/2025/07/JULY-DEC-2023.pdf">
-
-                                                                                            July-Dec 2023
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="wp-content/uploads/2025/07/JAN-JUNE-2024.pdf">
-
-                                                                                            Jan-June 2024
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="wp-content/uploads/2025/07/JULY-DEC-2024.pdf">
-
-                                                                                            July-Dec 2024
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-78340f5e elementor-widget thim-ekits-heading elementor-widget-thim-heading"
-                                                                        data-id="78340f5e" data-element_type="widget"
-                                                                        data-widget_type="thim-heading.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="sc_heading">
-                                                                                <h6 class="title">College Journal </h6>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                    <div class="elementor-element elementor-element-5cf32166 elementor-widget elementor-widget-thim-ekits-header-info"
-                                                                        data-id="5cf32166" data-element_type="widget"
-                                                                        data-widget_type="thim-ekits-header-info.default">
-                                                                        <div class="elementor-widget-container">
-                                                                            <div class="header-info-swapper">
-                                                                                <ul class="thim-header-info">
-                                                                                    <li>
-                                                                                        <a
-                                                                                            href="https://drive.google.com/drive/folders/1lncFWL3u16hWAUvAyJ38Tcer3RbpCZsd?usp=share_link">
-
-                                                                                            The 19 (1) (A)
-                                                                                        </a>
-                                                                                    </li>
-                                                                                    <li>
-                                                                                        <a href="#">
-
-                                                                                            Modern Law Review
-                                                                                        </a>
-                                                                                    </li>
-                                                                                </ul>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </section>
-                                                </div>
-                                            </ul>
+                                           
                                         </li>
                                         <li
                                             class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-15385 nav-item thim-ekits-menu__has-dropdown">
@@ -9087,34 +8381,10 @@
                                                     class="menu-item menu-item-type-post_type menu-item-object-post menu-item-19457 nav-item">
                                                     <a href="timetable/index.html"
                                                         class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Timetable</a>
-                                                <li
-                                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16249 nav-item">
-                                                    <a href="exam-forms-online/index.html"
-                                                        class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Exam
-                                                        Forms online</a>
-                                                <li
-                                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16250 nav-item">
-                                                    <a href="photo-scan-copy-revaluation/index.html"
-                                                        class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Photo/Scan
-                                                        Copy &#038; Revaluation</a>
-                                                <li
-                                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16251 nav-item">
-                                                    <a href="results/index.html"
-                                                        class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Results</a>
+                                                
                                             </ul>
                                         </li>
-                                        <li
-                                            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17404 nav-item thim-ekits-menu__has-dropdown">
-                                            <a href="#" class="thim-ekits-menu__nav-link">Alumni Association</a><span
-                                                class="thim-ekits-menu__icon"></span>
-                                            <ul class="thim-ekits-menu__dropdown sub-menu">
-                                                <li
-                                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-17402 nav-item">
-                                                    <a target="_blank" rel="noopener" href="#"
-                                                        class=" thim-ekits-menu__nav-link thim-ekits-menu__dropdown-item">Alumni
-                                                        Engagement Participation</a>
-                                            </ul>
-                                        </li>
+                                       
                                     </ul>
                                 </nav>
 

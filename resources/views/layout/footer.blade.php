@@ -504,9 +504,9 @@
                                 <div class="elementor-widget-container">
                                   <a href="index.html">
                                     <img loading="lazy" decoding="async" width="300" height="83"
-                                      src="wp-content/uploads/2022/10/white-orange-logo-e1697104315742-300x83.png"
+                                      src="web 2.jpg"
                                       class="attachment-medium size-medium wp-image-15949" alt=""
-                                      srcset="https://modernlawcollege.org/wp-content/uploads/2022/10/white-orange-logo-e1697104315742-300x83.png 300w, https://modernlawcollege.org/wp-content/uploads/2022/10/white-orange-logo-e1697104315742.png 500w"
+                                      srcset=""
                                       sizes="(max-width: 300px) 100vw, 300px" /> </a>
                                 </div>
                               </div>
@@ -522,22 +522,21 @@
                                           <span>
                                             <i aria-hidden="true" class="tk tk-phone"></i> </span>
 
-                                          8624024753
+                                          9011000606
                                         </a>
                                       </li>
                                       <li>
                                         <span>
                                           <i aria-hidden="true" class="tk tk-map-marker"></i> </span>
 
-                                        Modern Law College University of Pune Circle, Sr. No.85/86, Pashan Road,
-                                        Ganeshkhind, Pune, Maharashtra 411016, India
+                                        Sr. No. 28 Jijamata Chwok Behind Ambegon Pathar Chowki, Ambegon Pathar Pune, Maharashtra, India -411046
                                       </li>
                                       <li>
-                                        <a href="mailto:Info.modernlaw@gmail.com">
+                                        <a href="mailto:ltdklaw@gmail.com">
                                           <span>
                                             <i aria-hidden="true" class="tk tk-envelope"></i> </span>
 
-                                          Info.modernlaw@gmail.com
+                                          ltdklaw@gmail.com
                                         </a>
                                       </li>
                                     </ul>
@@ -603,7 +602,7 @@
                                         <li id="menu-item-16709"
                                           class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16709">
                                           <a href="teaching-faculty/index.html">Faculty</a></li>
-                                        <li id="menu-item-16710"
+                                        <!-- <li id="menu-item-16710"
                                           class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16710">
                                           <a href="achievements/index.html">Achievements</a></li>
                                         <li id="menu-item-13727"
@@ -618,7 +617,7 @@
                                         <li id="menu-item-18101"
                                           class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18101">
                                           <a href="modern-arbitration-centre/index.html">Modern Arbitration Centre</a>
-                                        </li>
+                                        </li> -->
                                       </ul>
                                     </div>
                                   </div>
@@ -650,7 +649,7 @@
                                         <li id="menu-item-16722"
                                           class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16722">
                                           <a href="about-us/index.html">About Us</a></li>
-                                        <li id="menu-item-16723"
+                                        <!-- <li id="menu-item-16723"
                                           class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16723">
                                           <a href="blog/index.html">News</a></li>
                                         <li id="menu-item-16731"
@@ -658,7 +657,7 @@
                                           <a href="events/index.html">Events</a></li>
                                         <li id="menu-item-16725"
                                           class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16725">
-                                          <a href="contact/index.html">Contact</a></li>
+                                          <a href="contact/index.html">Contact</a></li> -->
                                       </ul>
                                     </div>
                                   </div>
@@ -693,7 +692,7 @@
                                         <li id="menu-item-15337"
                                           class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15337">
                                           <a href="https://www.antiragging.in/">Anti Ragging form</a></li>
-                                        <li id="menu-item-15339"
+                                        <!-- <li id="menu-item-15339"
                                           class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15339">
                                           <a href="http://www.unipune.ac.in/">Savitribai Phule Pune University</a></li>
                                         <li id="menu-item-15340"
@@ -702,7 +701,7 @@
                                         <li id="menu-item-15341"
                                           class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15341">
                                           <a href="http://www.barcouncilofindia.org/">Bar Council of India</a></li>
-                                      </ul>
+                                      </ul> -->
                                     </div>
                                   </div>
                                 </div>
@@ -719,26 +718,14 @@
                             class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-54b0351"
                             data-id="54b0351" data-element_type="column">
                             <div class="elementor-widget-wrap elementor-element-populated">
-                              <div
-                                class="elementor-element elementor-element-03d80c2 elementor-widget__width-auto elementor-absolute elementor-widget elementor-widget-thim-ekits-back-to-top"
-                                data-id="03d80c2" data-element_type="widget"
-                                data-settings="{&quot;_position&quot;:&quot;absolute&quot;}"
-                                data-widget_type="thim-ekits-back-to-top.default">
-                                <div class="elementor-widget-container">
-                                  <div class="back-to-top__swapper" id="back-to-top-kits">
-                                    <div class="back-to-top__button">
-                                      <i aria-hidden="true" class="tk tk-location-arrow"></i>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
+                              
                               <div
                                 class="elementor-element elementor-element-bf8d816 elementor-widget elementor-widget-heading"
                                 data-id="bf8d816" data-element_type="widget" data-widget_type="heading.default">
                                 <div class="elementor-widget-container">
                                   <h4 class="elementor-heading-title elementor-size-default"><a
-                                      href="https://technexthub.com/">Copyright © 2009 - 2025. All Rights Reserved By
-                                      Modern Law College. Designed, Developed &amp; Maintained By TechNextHub</a></h4>
+                                      href="https://orianatech.in" target="_blank">Copyright ©2025. All Rights Reserved By
+                                      LTDK Law College. Designed By ORIANATECH</a></h4>
                                 </div>
                               </div>
                             </div>
